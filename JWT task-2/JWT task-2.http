@@ -1,0 +1,6 @@
+@JWT_task_2_HostAddress = http://localhost:5095
+
+GET {{JWT_task_2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
